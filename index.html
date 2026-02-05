@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veux-tu être ma Valentine ?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-hearts" id="hearts-container"></div>
+    
+    <div class="container" id="main-card">
+        <div class="card">
+            <div class="image-container">
+                <img src="https://media.giphy.com/media/26FLdmIp6wJr91JAI/giphy.gif" alt="Amour" id="valentine-img">
+            </div>
+            <h1 id="question">Veux-tu être ma Valentine ?</h1>
+            <div class="buttons" id="btn-group">
+                <button id="yes-btn" class="btn yes">OUI ! ❤️</button>
+                <button id="no-btn" class="btn no">Non 😢</button>
+            </div>
+            <div id="success-message" class="hidden">
+                <h2 class="love-text">C'est merveilleux! 🎉</h2>
+                <p>Tu as fait de moi la personne la plus heureuse ! ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
